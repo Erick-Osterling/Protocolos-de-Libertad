@@ -1,0 +1,303 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --negro: #0a0a0a;
+  --blanco: #f5f2ec;
+  --crema: #ede8df;
+  --gris: #6b6560;
+  --gris-claro: #c8c2b8;
+  --dorado: #b8975a;
+  --fuente-display: 'Cormorant Garamond', Georgia, serif;
+  --fuente-mono: 'DM Mono', monospace;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--negro);
+  color: var(--blanco);
+  font-family: var(--fuente-display);
+  font-weight: 300;
+  line-height: 1.7;
+}
+
+.contenedor {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+/* HERO */
+.hero {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 4rem 2rem;
+  position: relative;
+  border-bottom: 1px solid #222;
+}
+
+.hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse at 50% 60%, #1a1510 0%, #0a0a0a 70%);
+  z-index: 0;
+}
+
+.hero-inner {
+  position: relative;
+  z-index: 1;
+}
+
+.eyebrow {
+  font-family: var(--fuente-mono);
+  font-size: 0.7rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--dorado);
+  margin-bottom: 2rem;
+}
+
+.hero h1 {
+  font-size: clamp(3rem, 8vw, 6.5rem);
+  font-weight: 300;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  margin-bottom: 0.5rem;
+  color: var(--blanco);
+}
+
+.hero h1 em {
+  font-style: italic;
+  color: var(--dorado);
+}
+
+.subtitulo {
+  font-size: clamp(1.2rem, 3vw, 1.8rem);
+  font-style: italic;
+  color: var(--gris-claro);
+  margin-bottom: 2rem;
+}
+
+.bajada {
+  font-size: 1rem;
+  color: var(--gris);
+  margin-bottom: 3rem;
+  font-family: var(--fuente-mono);
+  font-size: 0.8rem;
+  letter-spacing: 0.05em;
+  line-height: 2;
+}
+
+.cta {
+  display: inline-block;
+  padding: 0.75rem 2.5rem;
+  border: 1px solid var(--dorado);
+  color: var(--dorado);
+  text-decoration: none;
+  font-family: var(--fuente-mono);
+  font-size: 0.75rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  transition: background 0.2s, color 0.2s;
+}
+
+.cta:hover {
+  background: var(--dorado);
+  color: var(--negro);
+}
+
+/* INTRO */
+.intro {
+  padding: 6rem 2rem;
+  border-bottom: 1px solid #1a1a1a;
+}
+
+.intro-texto {
+  font-size: clamp(1.1rem, 2.5vw, 1.5rem);
+  line-height: 2;
+  color: var(--gris-claro);
+  text-align: center;
+  max-width: 680px;
+  margin: 0 auto;
+}
+
+.intro-texto strong {
+  color: var(--blanco);
+  font-weight: 400;
+}
+
+/* CAMINOS */
+.caminos {
+  padding: 6rem 2rem;
+  border-bottom: 1px solid #1a1a1a;
+}
+
+.seccion-label {
+  font-family: var(--fuente-mono);
+  font-size: 0.65rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--dorado);
+  margin-bottom: 1rem;
+}
+
+.caminos h2 {
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  font-weight: 300;
+  line-height: 1.2;
+  margin-bottom: 1rem;
+  color: var(--blanco);
+}
+
+.seccion-desc {
+  color: var(--gris);
+  font-family: var(--fuente-mono);
+  font-size: 0.78rem;
+  letter-spacing: 0.05em;
+  margin-bottom: 3rem;
+  line-height: 2;
+}
+
+.caminos-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1px;
+  border: 1px solid #1e1e1e;
+}
+
+.camino {
+  display: block;
+  padding: 2rem;
+  text-decoration: none;
+  color: var(--blanco);
+  border: 1px solid transparent;
+  position: relative;
+  transition: background 0.2s, border-color 0.2s;
+  background: #0e0e0e;
+}
+
+.camino:hover {
+  background: #141410;
+  border-color: var(--dorado);
+}
+
+.camino-num {
+  font-family: var(--fuente-mono);
+  font-size: 0.65rem;
+  color: var(--dorado);
+  letter-spacing: 0.1em;
+  display: block;
+  margin-bottom: 1rem;
+}
+
+.camino h3 {
+  font-size: 1.5rem;
+  font-weight: 300;
+  margin-bottom: 0.5rem;
+  letter-spacing: -0.01em;
+}
+
+.camino p {
+  font-size: 0.85rem;
+  color: var(--gris);
+  font-family: var(--fuente-mono);
+  line-height: 1.7;
+}
+
+.camino-flecha {
+  position: absolute;
+  bottom: 1.5rem;
+  right: 1.5rem;
+  color: var(--dorado);
+  font-size: 1.2rem;
+  opacity: 0;
+  transition: opacity 0.2s, transform 0.2s;
+}
+
+.camino:hover .camino-flecha {
+  opacity: 1;
+  transform: translateX(4px);
+}
+
+/* CONVERGENCIA */
+.convergencia {
+  padding: 7rem 2rem;
+  border-bottom: 1px solid #1a1a1a;
+  text-align: center;
+}
+
+.convergencia-cita {
+  font-size: clamp(1.2rem, 3vw, 2rem);
+  font-weight: 300;
+  line-height: 1.9;
+  color: var(--gris-claro);
+  max-width: 620px;
+  margin: 0 auto;
+}
+
+.convergencia-cita em {
+  color: var(--blanco);
+  font-style: italic;
+}
+
+/* ACCION */
+.accion {
+  padding: 6rem 2rem;
+  border-bottom: 1px solid #1a1a1a;
+}
+
+.accion h2 {
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  font-weight: 300;
+  line-height: 1.2;
+  margin-bottom: 1rem;
+}
+
+.cta-secundario {
+  border-color: var(--gris-claro);
+  color: var(--gris-claro);
+  margin-top: 2.5rem;
+}
+
+.cta-secundario:hover {
+  background: var(--gris-claro);
+  color: var(--negro);
+}
+
+/* FOOTER */
+footer {
+  padding: 4rem 2rem;
+  text-align: center;
+}
+
+.footer-frase {
+  font-size: 1.1rem;
+  font-style: italic;
+  color: var(--gris-claro);
+  margin-bottom: 1rem;
+}
+
+.footer-copy {
+  font-family: var(--fuente-mono);
+  font-size: 0.65rem;
+  color: var(--gris);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+/* RESPONSIVE */
+@media (max-width: 600px) {
+  .caminos-grid {
+    grid-template-columns: 1fr;
+  }
+}
