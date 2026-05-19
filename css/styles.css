@@ -8,9 +8,9 @@
   --negro: #0a0a0a;
   --blanco: #f5f2ec;
   --crema: #ede8df;
-  --gris: #6b6560;
-  --gris-claro: #c8c2b8;
-  --dorado: #b8975a;
+  --gris: #9e9890;
+  --gris-claro: #d8d2c8;
+  --dorado: #c9a96e;
   --fuente-display: 'Cormorant Garamond', Georgia, serif;
   --fuente-mono: 'DM Mono', monospace;
 }
@@ -89,11 +89,10 @@ body {
 }
 
 .bajada {
-  font-size: 1rem;
-  color: var(--gris);
+  color: #a8a29a;
   margin-bottom: 3rem;
   font-family: var(--fuente-mono);
-  font-size: 0.8rem;
+  font-size: 0.9rem;
   letter-spacing: 0.05em;
   line-height: 2;
 }
@@ -123,9 +122,9 @@ body {
 }
 
 .intro-texto {
-  font-size: clamp(1.1rem, 2.5vw, 1.5rem);
+  font-size: clamp(1.2rem, 2.5vw, 1.6rem);
   line-height: 2;
-  color: var(--gris-claro);
+  color: var(--blanco);
   text-align: center;
   max-width: 680px;
   margin: 0 auto;
@@ -160,9 +159,9 @@ body {
 }
 
 .seccion-desc {
-  color: var(--gris);
+  color: #a8a29a;
   font-family: var(--fuente-mono);
-  font-size: 0.78rem;
+  font-size: 0.85rem;
   letter-spacing: 0.05em;
   margin-bottom: 3rem;
   line-height: 2;
@@ -208,8 +207,8 @@ body {
 }
 
 .camino p {
-  font-size: 0.85rem;
-  color: var(--gris);
+  font-size: 0.9rem;
+  color: #a8a29a;
   font-family: var(--fuente-mono);
   line-height: 1.7;
 }
@@ -237,10 +236,10 @@ body {
 }
 
 .convergencia-cita {
-  font-size: clamp(1.2rem, 3vw, 2rem);
+  font-size: clamp(1.3rem, 3vw, 2.1rem);
   font-weight: 300;
   line-height: 1.9;
-  color: var(--gris-claro);
+  color: var(--blanco);
   max-width: 620px;
   margin: 0 auto;
 }
